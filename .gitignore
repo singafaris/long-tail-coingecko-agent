@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+# Live reports may contain a wallet address / balances — keep local.
+reports/live-report.md
+# Internal preparation packs — not part of the public submission repo.
+DEMO_RECORDING_PACK.md
+PUBLISH_PACK.md
+SUBMISSION_FORM_DRAFT.md
